@@ -133,6 +133,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: nowrap;
+  overflow: hidden;
   padding: 10px 20px;
   margin: 0 auto;
   max-width: 1024px;
@@ -176,7 +178,7 @@ button {
   gap: 28px;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .navbar-links {
     display: flex;
   }
