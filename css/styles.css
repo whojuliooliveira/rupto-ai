@@ -358,13 +358,13 @@ button {
 
 /* Section defaults */
 section {
-  padding: 112px 36px;
+  padding: 72px 36px;
   position: relative;
 }
 
 @media (min-width: 768px) {
   section {
-    padding: 112px calc(max(8vw, (100vw - 1024px) / 2) + 20px);
+    padding: 72px calc(max(8vw, (100vw - 1024px) / 2) + 20px);
   }
 }
 
@@ -428,9 +428,9 @@ h2.section-title {
 
 /* Section 2: Capabilities (Onde a IA faz diferença) */
 .capabilities-section {
-  padding-top: 90px;
+  padding-top: 64px;
   padding-right: 36px;
-  padding-bottom: 128px;
+  padding-bottom: 80px;
   padding-left: 36px;
 }
 
@@ -694,8 +694,8 @@ h2.section-title {
 
 /* Section 3: How it works (steps timeline) */
 .how-section {
-  padding-top: 152px;
-  padding-bottom: 152px;
+  padding-top: 88px;
+  padding-bottom: 96px;
 }
 
 .how-intro {
@@ -894,8 +894,8 @@ h2.section-title {
 
 @media (max-width: 767px) {
   .how-section {
-    padding-top: 112px;
-    padding-bottom: 112px;
+    padding-top: 64px;
+    padding-bottom: 72px;
   }
 
   .how-intro {
