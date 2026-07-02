@@ -277,16 +277,21 @@
     initCal();
     Cal.ns.site("inline", {
       elementOrSelector: "#my-cal-inline-site",
-      config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
+      config: {
+        layout: "month_view",
+        useSlotsViewOnSmallScreen: "true",
+        theme: "dark",
+      },
       calLink: "whojuliooliveira/site",
     });
     Cal.ns.site("ui", {
+      theme: "dark",
       hideEventTypeDetails: false,
       layout: "month_view",
       cssVarsPerTheme: {
         dark: {
-          "cal-brand": "#2563eb",
-          "cal-brand-emphasis": "#1d4ed8",
+          "cal-brand": "#2f80ed",
+          "cal-brand-emphasis": "#1e63c8",
           "cal-brand-text": "#ffffff",
         },
       },

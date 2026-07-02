@@ -1027,31 +1027,24 @@ h2.section-title {
   width: 100%;
   max-width: 1040px;
   margin: 0 auto;
-  padding: 20px;
-  border-radius: 28px;
-  border: 1px solid rgba(47, 128, 237, 0.14);
-  background: linear-gradient(160deg, rgba(47, 128, 237, 0.05), rgba(10, 12, 18, 0.4));
   isolation: isolate;
-  overflow: hidden;
 }
 
 .booking-widget-wrap::before {
   content: "";
   position: absolute;
-  inset: -1px;
   z-index: -1;
+  top: -80px;
+  left: 50%;
+  width: 780px;
+  max-width: 140%;
+  height: 480px;
+  transform: translateX(-50%);
   pointer-events: none;
   background:
-    radial-gradient(55% 60% at 20% 0%, rgba(47, 128, 237, 0.22) 0%, transparent 60%),
-    radial-gradient(45% 55% at 85% 100%, rgba(111, 178, 255, 0.16) 0%, transparent 60%);
-  filter: blur(40px);
-}
-
-@media (max-width: 767px) {
-  .booking-widget-wrap {
-    padding: 12px;
-    border-radius: 20px;
-  }
+    radial-gradient(50% 60% at 30% 30%, rgba(47, 128, 237, 0.3) 0%, transparent 70%),
+    radial-gradient(45% 55% at 75% 60%, rgba(111, 178, 255, 0.2) 0%, transparent 70%);
+  filter: blur(60px);
 }
 
 #my-cal-inline-site {
@@ -1062,6 +1055,7 @@ h2.section-title {
   margin: 0 auto;
   min-height: 600px;
   overflow: visible;
+  border-radius: 20px;
 }
 
 /* Footer */
