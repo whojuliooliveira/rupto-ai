@@ -360,6 +360,7 @@ button {
 section {
   padding: 72px 36px;
   position: relative;
+  scroll-margin-top: 96px;
 }
 
 @media (min-width: 768px) {
