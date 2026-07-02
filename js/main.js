@@ -43,7 +43,7 @@
 
     const track = timeline.querySelector(".steps-track");
     const steps = Array.from(timeline.querySelectorAll(".step"));
-    const nextSection = document.querySelector('[data-rupto-section="market"]');
+    const nextSection = document.querySelector('[data-rupto-section="audience"]');
     if (!track || steps.length === 0 || !nextSection) return;
 
     const reducedMotion = window.matchMedia(
@@ -84,18 +84,31 @@
       const activationY =
         trackRect.top + trackRect.height * progress + 80;
 
-      timeline.style.setProperty("--timeline-progress", progress.toFixed(4));
+      let effectiveProgress = progress;
 
       steps.forEach((step, index) => {
         const icon = step.querySelector(".step-icon");
         if (!icon) return;
         const iconRect = icon.getBoundingClientRect();
         const iconCenter = iconRect.top + iconRect.height / 2;
-        step.classList.toggle(
-          "is-active",
-          index === 0 || iconCenter <= activationY
-        );
+        const isInViewport = iconRect.top <= lineY;
+        const isActive =
+          index === 0 || iconCenter <= activationY || isInViewport;
+        step.classList.toggle("is-active", isActive);
+
+        if (isActive) {
+          const iconProgress = Math.max(
+            0,
+            Math.min(1, (iconCenter - trackRect.top) / trackRect.height)
+          );
+          effectiveProgress = Math.max(effectiveProgress, iconProgress);
+        }
       });
+
+      timeline.style.setProperty(
+        "--timeline-progress",
+        effectiveProgress.toFixed(4)
+      );
     }
 
     function requestTimelineUpdate() {
@@ -111,6 +124,73 @@
     });
     window.addEventListener("resize", requestTimelineUpdate);
     updateTimeline();
+  }
+
+  function initCapabilityTabs() {
+    const wrap = document.querySelector("[data-capability-tabs]");
+    if (!wrap) return;
+    const tabList = wrap.querySelector(".capabilities-tab-list");
+    const items = Array.from(wrap.querySelectorAll(".capabilities-item"));
+    const tabs = wrap.querySelectorAll(".capabilities-tab");
+    const panels = wrap.querySelectorAll(".capabilities-panel");
+    const desktopQuery = window.matchMedia("(min-width: 900px)");
+
+    let panelsContainer = null;
+    function getPanelsContainer() {
+      if (!panelsContainer) {
+        panelsContainer = document.createElement("div");
+        panelsContainer.className = "capabilities-panels";
+        tabList.insertAdjacentElement("afterend", panelsContainer);
+      }
+      return panelsContainer;
+    }
+
+    function layoutForDesktop() {
+      const container = getPanelsContainer();
+      items.forEach((item) => {
+        const panel = item.querySelector(".capabilities-panel");
+        if (panel) container.appendChild(panel);
+      });
+    }
+
+    function layoutForMobile() {
+      items.forEach((item) => {
+        const tab = item.querySelector(".capabilities-tab");
+        const target = tab.getAttribute("data-tab");
+        const panel = wrap.querySelector('[data-panel="' + target + '"]');
+        if (panel) item.appendChild(panel);
+      });
+      if (panelsContainer && panelsContainer.parentNode) {
+        panelsContainer.parentNode.removeChild(panelsContainer);
+        panelsContainer = null;
+      }
+    }
+
+    function applyResponsiveLayout() {
+      if (desktopQuery.matches) {
+        layoutForDesktop();
+      } else {
+        layoutForMobile();
+      }
+    }
+
+    applyResponsiveLayout();
+    desktopQuery.addEventListener("change", applyResponsiveLayout);
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", function () {
+        const target = tab.getAttribute("data-tab");
+        tabs.forEach((t) => {
+          t.classList.remove("is-active");
+          t.setAttribute("aria-selected", "false");
+        });
+        panels.forEach((p) => p.classList.remove("is-active"));
+        tab.classList.add("is-active");
+        tab.setAttribute("aria-selected", "true");
+        const panel = wrap.querySelector('[data-panel="' + target + '"]');
+        if (panel) panel.classList.add("is-active");
+      });
+    });
   }
 
   function initFaqAccordion() {
@@ -225,6 +305,7 @@
     initMobileMenu();
     initScrollReveal();
     initStepsTimeline();
+    initCapabilityTabs();
     initFaqAccordion();
     initCtaButtons();
     observeCalSection();
