@@ -679,6 +679,17 @@ h2.section-title {
   }
 }
 
+.capabilities-closing {
+  max-width: 520px;
+  margin: 48px auto 0;
+  text-align: center;
+  color: #aaa;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
 /* Section 3: How it works (steps timeline) */
 .how-section {
   padding-top: 88px;
