@@ -85,6 +85,9 @@
         trackRect.top + trackRect.height * progress + 80;
 
       let effectiveProgress = progress;
+      const lastIcon = steps[steps.length - 1].querySelector(".step-icon");
+      const lastIconInViewport =
+        lastIcon && lastIcon.getBoundingClientRect().top <= lineY;
 
       steps.forEach((step, index) => {
         const icon = step.querySelector(".step-icon");
@@ -93,7 +96,10 @@
         const iconCenter = iconRect.top + iconRect.height / 2;
         const isInViewport = iconRect.top <= lineY;
         const isActive =
-          index === 0 || iconCenter <= activationY || isInViewport;
+          index === 0 ||
+          iconCenter <= activationY ||
+          isInViewport ||
+          lastIconInViewport;
         step.classList.toggle("is-active", isActive);
 
         if (isActive) {
@@ -104,6 +110,10 @@
           effectiveProgress = Math.max(effectiveProgress, iconProgress);
         }
       });
+
+      if (lastIconInViewport) {
+        effectiveProgress = 1;
+      }
 
       timeline.style.setProperty(
         "--timeline-progress",
