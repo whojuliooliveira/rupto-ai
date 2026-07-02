@@ -1206,25 +1206,21 @@ footer {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  width: 235.3px;
-  height: 54px;
-  padding: 14px 26px;
-  border: 0;
-  border-radius: 999px;
-  background: linear-gradient(110deg, #1e63c8 0%, #2f80ed 55%, #6aa8f7 100%);
+  padding: 16px 40px;
+  border: 1px solid rgba(111, 178, 255, 0.3);
+  border-radius: 9999px;
+  background: linear-gradient(135deg, rgb(77, 150, 255), rgb(47, 128, 237));
   color: #fff;
   cursor: pointer;
-  font-family: "Albert Sans", sans-serif;
+  font-family: "Inter", sans-serif;
   font-weight: 600;
-  font-size: 16px;
-  box-shadow: 0 8px 24px rgba(31, 105, 211, 0.2);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  font-size: 15px;
+  box-shadow: 0 0 30px rgba(47, 128, 237, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: box-shadow 0.4s ease;
 }
 
 .cta-btn:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.08);
-  box-shadow: 0 12px 30px rgba(31, 105, 211, 0.3);
+  box-shadow: 0 0 44px rgba(47, 128, 237, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
 .hero-support {
