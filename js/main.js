@@ -192,11 +192,11 @@
         const target = tab.getAttribute("data-tab");
         tabs.forEach((t) => {
           t.classList.remove("is-active");
-          t.setAttribute("aria-selected", "false");
+          t.setAttribute("aria-pressed", "false");
         });
         panels.forEach((p) => p.classList.remove("is-active"));
         tab.classList.add("is-active");
-        tab.setAttribute("aria-selected", "true");
+        tab.setAttribute("aria-pressed", "true");
         const panel = wrap.querySelector('[data-panel="' + target + '"]');
         if (panel) panel.classList.add("is-active");
       });
