@@ -1245,6 +1245,12 @@ footer {
   text-wrap: balance;
 }
 
+@media (max-width: 399px) {
+  .hero-title {
+    font-size: 8.6vw;
+  }
+}
+
 .hero-title strong {
   font-weight: 700;
 }
