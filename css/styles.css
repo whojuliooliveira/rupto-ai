@@ -1303,30 +1303,3 @@ footer {
   font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* Audience section */
-.audience {
-  max-width: 900px;
-  margin: 24px auto 0;
-  text-align: center;
-}
-
-.audience .section-title {
-  font-size: clamp(24px, 7vw, 52px);
-}
-
-@media (max-width: 767px) {
-  .audience .section-title {
-    font-size: 24px;
-    line-height: 1.3;
-  }
-}
-
-.audience-copy {
-  max-width: 740px;
-  margin: 0 auto 32px;
-  color: #888;
-  font-family: "Inter", sans-serif;
-  font-size: 16px;
-  line-height: 1.75;
-}
-

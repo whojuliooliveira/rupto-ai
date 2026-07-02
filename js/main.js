@@ -43,7 +43,7 @@
 
     const track = timeline.querySelector(".steps-track");
     const steps = Array.from(timeline.querySelectorAll(".step"));
-    const nextSection = document.querySelector('[data-rupto-section="audience"]');
+    const nextSection = document.querySelector("#faq");
     if (!track || steps.length === 0 || !nextSection) return;
 
     const reducedMotion = window.matchMedia(
