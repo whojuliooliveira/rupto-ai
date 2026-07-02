@@ -126,13 +126,23 @@ button {
   top: 0;
   left: 0;
   right: 0;
-  height: 820px;
+  height: 420px;
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(68% 50% at 50% -10%, rgba(47, 128, 237, 0.16) 0%, transparent 60%),
-    radial-gradient(50% 40% at 70% 5%, rgba(77, 155, 255, 0.1) 0%, transparent 50%),
-    radial-gradient(40% 35% at 30% 0%, rgba(111, 178, 255, 0.08) 0%, transparent 45%);
+    radial-gradient(68% 50% at 50% -10%, rgba(47, 128, 237, 0.08) 0%, transparent 60%),
+    radial-gradient(50% 40% at 70% 5%, rgba(77, 155, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(40% 35% at 30% 0%, rgba(111, 178, 255, 0.04) 0%, transparent 45%);
+}
+
+@media (min-width: 768px) {
+  .navbar::before {
+    height: 820px;
+    background:
+      radial-gradient(68% 50% at 50% -10%, rgba(47, 128, 237, 0.16) 0%, transparent 60%),
+      radial-gradient(50% 40% at 70% 5%, rgba(77, 155, 255, 0.1) 0%, transparent 50%),
+      radial-gradient(40% 35% at 30% 0%, rgba(111, 178, 255, 0.08) 0%, transparent 45%);
+  }
 }
 
 .navbar-inner {
