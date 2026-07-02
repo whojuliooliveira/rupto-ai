@@ -675,9 +675,14 @@ h2.section-title {
   }
 }
 
+@media (max-width: 767px) {
+  .capabilities-section {
+    padding-top: 48px;
+  }
+}
+
 @media (max-width: 479px) {
   .capabilities-section {
-    padding-top: 72px;
     padding-bottom: 96px;
   }
 
@@ -1127,10 +1132,11 @@ footer {
   isolation: isolate;
 }
 
-@media (max-width: 479px) {
+@media (max-width: 767px) {
   .hero-section {
+    min-height: 0;
     padding-top: 88px;
-    padding-bottom: 72px;
+    padding-bottom: 32px;
   }
 }
 
