@@ -99,11 +99,18 @@ button {
 /* Navbar */
 .navbar {
   position: fixed;
-  top: 24px;
+  top: 12px;
   left: 0;
   right: 0;
   z-index: 40;
-  padding: 0 16px;
+  padding: 0 12px;
+}
+
+@media (min-width: 480px) {
+  .navbar {
+    top: 24px;
+    padding: 0 16px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -135,13 +142,19 @@ button {
   justify-content: space-between;
   flex-wrap: nowrap;
   overflow: hidden;
-  padding: 10px 20px;
+  padding: 8px 14px;
   margin: 0 auto;
   max-width: 1024px;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.02);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+@media (min-width: 480px) {
+  .navbar-inner {
+    padding: 10px 20px;
+  }
 }
 
 .navbar:has(.navbar-mobile-panel.open) .navbar-inner {
@@ -1157,14 +1170,13 @@ footer {
 }
 
 .hero-scroll-indicator {
-  position: absolute;
-  left: 50%;
-  bottom: 40px;
+  position: relative;
+  margin: 32px auto 0;
   z-index: 2;
   width: 1px;
   height: 45px;
   overflow: hidden;
-  transform: translateX(-50%) scaleX(0.85);
+  transform: scaleX(0.85);
 }
 
 .hero-scroll-line {
@@ -1191,8 +1203,8 @@ footer {
 
 @media (max-width: 767px) {
   .hero-scroll-indicator {
-    bottom: 24px;
-    height: 44px;
+    margin-top: 24px;
+    height: 36px;
   }
 }
 
