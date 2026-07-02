@@ -263,7 +263,7 @@
           p(cal, ar);
         };
     })(window, "https://app.cal.com/embed/embed.js", "init");
-    Cal("init", "site", { origin: "https://app.cal.com" });
+    Cal("init", "diagnostico", { origin: "https://app.cal.com" });
     Cal.config = Cal.config || {};
     Cal.config.forwardQueryParams = true;
   }
@@ -275,16 +275,16 @@
     if (!div) return;
     calMounted = true;
     initCal();
-    Cal.ns.site("inline", {
+    Cal.ns.diagnostico("inline", {
       elementOrSelector: "#my-cal-inline-site",
       config: {
         layout: "month_view",
         useSlotsViewOnSmallScreen: "true",
         theme: "dark",
       },
-      calLink: "whojuliooliveira/site",
+      calLink: "whojuliooliveira/diagnostico",
     });
-    Cal.ns.site("ui", {
+    Cal.ns.diagnostico("ui", {
       theme: "dark",
       hideEventTypeDetails: false,
       layout: "month_view",
