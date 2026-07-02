@@ -1027,10 +1027,16 @@ h2.section-title {
   width: 100%;
   max-width: 1040px;
   margin: 0 auto;
-  padding: 2px;
-  border-radius: 22px;
-  background: linear-gradient(160deg, rgba(47, 128, 237, 0.35), rgba(111, 178, 255, 0.12) 40%, rgba(47, 128, 237, 0.08));
-  box-shadow: 0 0 60px rgba(47, 128, 237, 0.14);
+}
+
+.booking-widget-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -10%;
+  pointer-events: none;
+  background: radial-gradient(ellipse 55% 60% at 50% 50%, rgba(47, 128, 237, 0.32) 0%, rgba(47, 128, 237, 0.12) 45%, transparent 75%);
+  filter: blur(50px);
 }
 
 #my-cal-inline-site {
