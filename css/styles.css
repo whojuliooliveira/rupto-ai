@@ -19,6 +19,7 @@
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
   scrollbar-color: #3a3a3a #050505;
   scrollbar-width: thin;
