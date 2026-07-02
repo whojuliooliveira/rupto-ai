@@ -1014,10 +1014,6 @@ h2.section-title {
   .booking-title {
     text-wrap: balance;
   }
-
-  .booking-title br {
-    display: none;
-  }
 }
 
 .booking-section .section-lead {
