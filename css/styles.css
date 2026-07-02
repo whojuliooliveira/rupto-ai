@@ -730,7 +730,7 @@ h2.section-title {
   z-index: 0;
   left: 27.75px;
   top: 28px;
-  bottom: -72px;
+  bottom: 28px;
   width: 2px;
   background: rgba(255, 255, 255, 0.08);
   overflow: hidden;
@@ -750,7 +750,7 @@ h2.section-title {
   .steps-track {
     left: 34.75px;
     top: 35px;
-    bottom: -100px;
+    bottom: 35px;
   }
 }
 
