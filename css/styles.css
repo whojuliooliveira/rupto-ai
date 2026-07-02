@@ -715,10 +715,6 @@ h2.section-title {
   margin-bottom: 0;
 }
 
-.how-title-break {
-  display: block;
-}
-
 .steps {
   --timeline-progress: 0;
   max-width: 760px;
@@ -902,10 +898,6 @@ h2.section-title {
 
   .how-intro {
     margin-bottom: 64px;
-  }
-
-  .how-title-break {
-    display: none;
   }
 
   .step {
