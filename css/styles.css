@@ -1022,7 +1022,41 @@ h2.section-title {
   margin-bottom: 24px;
 }
 
+.booking-widget-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 28px;
+  border: 1px solid rgba(47, 128, 237, 0.14);
+  background: linear-gradient(160deg, rgba(47, 128, 237, 0.05), rgba(10, 12, 18, 0.4));
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.booking-widget-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(55% 60% at 20% 0%, rgba(47, 128, 237, 0.22) 0%, transparent 60%),
+    radial-gradient(45% 55% at 85% 100%, rgba(111, 178, 255, 0.16) 0%, transparent 60%);
+  filter: blur(40px);
+}
+
+@media (max-width: 767px) {
+  .booking-widget-wrap {
+    padding: 12px;
+    border-radius: 20px;
+  }
+}
+
 #my-cal-inline-site {
+  position: relative;
+  z-index: 1;
   width: 100%;
   max-width: 1000px;
   margin: 0 auto;
