@@ -1,498 +1,278 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#050505">
-  <title>Rupto AI — IA aplicada a vendas e crescimento</title>
-  <meta name="description" content="Identificamos onde sua operação comercial está perdendo venda e usamos IA para resolver, começando pelo gargalo que mais custa dinheiro.">
-  <meta name="author" content="Rupto AI — Júlio Oliveira">
-  <meta name="robots" content="index, follow">
-  <meta name="keywords" content="diagnóstico comercial, IA aplicada a vendas, automação comercial, inteligência artificial para vendas, operação comercial, Rupto AI">
-  <link rel="canonical" href="https://ruptoai.com/">
+  <!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupto AI · Diagnóstico gratuito de IA para sua operação</title>
+<meta name="description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
+<meta name="keywords" content="inteligência artificial para empresas, consultoria de IA, automação de processos, IA para vendas, diagnóstico de operação, implementação de IA, Rupto AI">
+<meta name="author" content="Rupto AI">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ruptoai.com/">
 
-  <link rel="icon" type="image/svg+xml" href="/assets/rupto-favicon.svg">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rupto AI">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://ruptoai.com/">
+<meta property="og:title" content="Rupto AI · Diagnóstico gratuito de IA para sua operação">
+<meta property="og:description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
+<meta property="og:image" content="https://ruptoai.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 
-  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="css/styles.css?v=96109b4b80" as="style">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rupto AI · Diagnóstico gratuito de IA para sua operação">
+<meta name="twitter:description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
+<meta name="twitter:image" content="https://ruptoai.com/og-image.jpg">
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ruptoai.com/">
-  <meta property="og:title" content="Rupto AI, Descubra o gargalo que trava o crescimento da sua empresa">
-  <meta property="og:description" content="Identificamos onde sua operação comercial está perdendo venda e usamos IA para resolver, começando pelo gargalo que mais custa dinheiro.">
-  <meta property="og:image" content="https://ruptoai.com/assets/og-preview.png">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="Rupto AI">
+<link rel="icon" type="image/svg+xml" href="assets/img/rupto-favicon.svg">
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ruptoai">
-  <meta name="twitter:title" content="Rupto AI, Descubra o gargalo que trava o crescimento da sua empresa">
-  <meta name="twitter:description" content="Identificamos onde sua operação comercial está perdendo venda e usamos IA para resolver, começando pelo gargalo que mais custa dinheiro.">
-  <meta name="twitter:image" content="https://ruptoai.com/assets/og-preview.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rupto AI",
+  "url": "https://ruptoai.com/",
+  "logo": "https://ruptoai.com/assets/img/rupto-logo.svg",
+  "description": "Consultoria que mapeia gargalos operacionais e implementa soluções de inteligência artificial para empresas.",
+  "sameAs": [
+    "https://www.linkedin.com/company/ruptoai"
+  ]
+}
+</script>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "name": "Rupto AI, Diagnóstico Operacional e Implementação de IA",
-        "url": "https://ruptoai.com",
-        "description": "Consultoria que mapeia a operação de empresas com inteligência artificial, identifica o gargalo que mais drena dinheiro e implementa agentes de IA sob medida para eliminá-lo.",
-        "areaServed": "BR",
-        "serviceType": "Diagnóstico operacional e implementação de agentes de IA sob medida",
-        "provider": {
-          "@type": "Organization",
-          "name": "Rupto AI",
-          "url": "https://ruptoai.com",
-          "foundingLocation": "Brasília, DF, Brasil",
-          "sameAs": ["https://www.linkedin.com/company/ruptoai/"]
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Serviços Rupto AI",
-          "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico Operacional com IA" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mapeamento de Prioridades" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Implementação de Agentes de IA sob medida" } }
-          ]
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "O que vocês fazem exatamente?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mapeamos sua operação, priorizamos o gargalo que mais custa dinheiro e construímos a solução de IA sob medida pra resolver ele. Você acompanha cada etapa, do diagnóstico à implementação."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quanto tempo leva pra ver resultado?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "O diagnóstico leva de 5 a 7 dias úteis. A implementação do primeiro sistema acontece nos 10 a 15 dias seguintes. O tempo até o primeiro resultado depende do gargalo identificado e da complexidade da operação."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Funciona pro meu tipo de empresa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Se sua empresa tem processos de atendimento, qualificação, follow-up ou agendamento que dependem de pessoas pra funcionar, funciona. O diagnóstico vai mostrar exatamente onde a IA faz diferença pra você."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Qual a diferença de vocês pra um chatbot ou ferramenta de IA?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A maioria das ferramentas é genérica e não conhece sua operação. A gente faz o diagnóstico antes de implementar qualquer coisa. É a diferença entre tomar um remédio aleatório e ir ao médico primeiro."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Meu problema é muito específico. Vocês conseguem resolver?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Essa é justamente a razão do diagnóstico. Não vendemos solução pronta. Mapeamos seu problema e construímos sob medida pra ele."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quanto custa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "O diagnóstico é gratuito. A partir do que ele revelar, montamos uma proposta sob medida pra sua operação. Agende uma conversa pra entender melhor."
-            }
-          }
-        ]
-      },
-      {
-        "@type": "Organization",
-        "name": "Rupto AI",
-        "alternateName": "Rupto AI",
-        "url": "https://ruptoai.com",
-        "description": "Empresa brasileira que realiza diagnóstico operacional com IA e implementa agentes de inteligência artificial sob medida para empresas.",
-        "foundingLocation": {
-          "@type": "Place",
-          "name": "Brasília",
-          "addressRegion": "DF",
-          "addressCountry": "BR"
-        },
-        "sameAs": ["https://www.linkedin.com/company/ruptoai/"],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "sales",
-          "availableLanguage": "Portuguese"
-        },
-        "founder": {
-          "@type": "Person",
-          "name": "Júlio Oliveira",
-          "jobTitle": "Fundador"
-        }
-      }
-    ]
+<style>
+  :root{
+    --bg:#000;--fg:#F2F2F2;--muted:#BBB;--dim:#888;--line:#2A2A2A;--line2:#1A1A1A;--card:#0A0A0A;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:"Helvetica Neue",Arial,sans-serif;
   }
-  </script>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:.98}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+  p{color:var(--muted)}
+  .strong{color:var(--fg);font-weight:700}
 
-  <link rel="stylesheet" href="css/styles.css?v=96109b4b80">
+  nav{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-family:var(--mono);font-size:12px;letter-spacing:.24em;color:var(--fg);display:flex;align-items:center;gap:9px}
+  .brand img{height:20px;width:auto;display:block}
+  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:14px 26px;border-radius:2px;transition:.2s;display:inline-block;cursor:pointer;border:1px solid var(--fg)}
+  .btn-solid{background:var(--fg);color:#000}
+  .btn-solid:hover{background:#fff;transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--muted);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--fg);color:var(--fg)}
+  .navcta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--fg);background:var(--fg);color:#000;border-radius:2px;padding:9px 16px}
+  .navcta:hover{background:#fff}
+
+  .hero{position:relative;padding:92px 0 70px;overflow:hidden;text-align:center}
+  .glow{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:980px;height:780px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 60%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1{font-size:clamp(40px,7.5vw,88px);text-transform:uppercase;max-width:19ch;margin:14px auto 0}
+  .hero .sub{margin:24px auto 0;max-width:56ch;font-size:18px;line-height:1.55}
+  .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;justify-content:center;align-items:center}
+  .pricetag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+  .pricetag b{color:var(--fg)}
+
+  section{padding:74px 0;border-top:1px solid var(--line2)}
+  .slabel{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+  .big{font-size:clamp(28px,4.6vw,50px);text-transform:uppercase;max-width:22ch}
+  .lead{margin-top:18px;max-width:62ch;font-size:17px;line-height:1.6}
+
+  /* pilares */
+  .pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2);margin-top:40px}
+  .pillar{background:var(--bg);padding:34px 30px}
+  .pillar .pn{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.1em;margin-bottom:14px}
+  .pillar h3{font-size:21px;color:var(--fg);letter-spacing:-.02em;line-height:1.1;text-transform:uppercase;white-space:nowrap}
+  .pillar p{font-size:14.5px;margin-top:12px;line-height:1.55}
+
+  /* manifesto */
+  .manifesto{font-size:clamp(24px,3.6vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.12;color:var(--fg);max-width:20ch}
+
+  /* objeções */
+  .obj{border-top:1px solid var(--line2);padding:24px 0}
+  .obj:first-of-type{border-top:none}
+  .obj .q{font-size:19px;font-weight:800;color:var(--fg);letter-spacing:-.02em}
+  .obj .a{font-size:16px;color:var(--muted);margin-top:8px;max-width:62ch;line-height:1.55}
+  .obj .a b{color:var(--fg)}
+
+  /* oferta */
+  .offer{border:1px solid #555;border-radius:5px;background:#0d0d0d;padding:48px 44px;text-align:center;max-width:1040px;margin:0 auto}
+  .offer .price{font-size:40px;font-weight:800;letter-spacing:-.03em;color:var(--fg);line-height:1.15;max-width:22ch;margin:0 auto;text-transform:uppercase}
+  .offer .price small{font-size:18px;font-weight:400;color:var(--dim);letter-spacing:0}
+  .offer .cancel{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:14px}
+  .offer ul{list-style:none;text-align:left;max-width:420px;margin:30px auto 0}
+  .offer li{font-size:15px;color:var(--muted);padding:11px 0;border-top:1px solid var(--line2);display:flex;gap:10px}
+  .offer li:first-child{border-top:none}
+  .offer li:before{content:"›";color:var(--dim)}
+  .offer li b{color:var(--fg)}
+  .offer .btn{margin-top:30px}
+  #my-cal-inline-diagnostico{height:700px;margin-top:36px;border-radius:4px;overflow:visible}
+
+  .final{text-align:center;padding:100px 0}
+  .final h2{font-size:clamp(34px,6.5vw,80px);text-transform:uppercase}
+  .final p{margin:22px auto 0;max-width:46ch;font-size:17px}
+
+  footer{border-top:1px solid var(--line2);padding:26px 0}
+  footer .wrap{display:flex;flex-direction:column;gap:16px}
+  footer .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+  footer .brandmark{display:flex;align-items:center;gap:8px;opacity:.55}
+  footer .brandmark img{height:13px;width:auto;display:block;filter:grayscale(1) brightness(1.6) opacity(.8)}
+  footer .b{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+  footer .social{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);transition:.2s}
+  footer .social:hover{color:var(--fg)}
+  footer .bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line2);padding-top:16px}
+  footer .f{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;opacity:.7}
+  footer .legal{display:flex;gap:18px;flex-wrap:wrap}
+  footer .legal a{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;opacity:.7;transition:.2s}
+  footer .legal a:hover{opacity:1;color:var(--fg)}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:760px){.pillars{grid-template-columns:1fr}.offer{padding:36px 24px}section{padding:58px 0}.pillar h3{white-space:normal}}
+</style>
 </head>
 <body>
-  <div class="bg-glow"></div>
-  <div class="bg-noise"></div>
 
-  <div class="page">
-    <nav class="navbar">
-      <div class="navbar-inner">
-        <a class="navbar-brand" href="#inicio" aria-label="Voltar ao início">
-          <img src="assets/rupto-logo.svg" alt="Rupto AI" width="22" height="22">
-          <span>Rupto AI</span>
-        </a>
-        <div class="navbar-links">
-          <a href="#solucoes">Soluções</a>
-          <a href="#como-funciona">Como funciona</a>
-          <a href="#faq">FAQ</a>
-        </div>
-        <div class="navbar-actions">
-          <a class="navbar-social" href="https://www.linkedin.com/company/ruptoai/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Rupto AI">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.34 3.1A2.16 2.16 0 1 1 5.34 7.42 2.16 2.16 0 0 1 5.34 3.1ZM3.47 8.86h3.74V20.9H3.47V8.86ZM9.55 8.86h3.58v1.65h.05c.5-.95 1.72-1.95 3.54-1.95 3.78 0 4.48 2.49 4.48 5.73v6.61h-3.73v-5.86c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.96H9.55V8.86Z"></path></svg>
-          </a>
-          <button class="navbar-cta" type="button" data-scroll-lp>Diagnóstico Gratuito</button>
-        </div>
-        <button class="navbar-menu-btn" type="button" id="navbar-menu-toggle" aria-label="Abrir menu">
-          <svg class="navbar-menu-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
-          <svg class="navbar-menu-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-      </div>
-      <div class="navbar-mobile-panel" id="navbar-mobile-panel">
-        <img class="navbar-mobile-watermark" src="assets/rupto-logo.svg" alt="" width="120" height="120" aria-hidden="true">
-        <div class="navbar-mobile-links">
-          <a href="#solucoes">Soluções</a>
-          <a href="#como-funciona">Como funciona</a>
-          <a href="#faq">FAQ</a>
-        </div>
-        <button class="navbar-cta" type="button" data-scroll-lp>Diagnóstico Gratuito</button>
-        <a class="navbar-mobile-social" href="https://www.linkedin.com/company/ruptoai/" target="_blank" rel="noopener noreferrer">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.34 3.1A2.16 2.16 0 1 1 5.34 7.42 2.16 2.16 0 0 1 5.34 3.1ZM3.47 8.86h3.74V20.9H3.47V8.86ZM9.55 8.86h3.58v1.65h.05c.5-.95 1.72-1.95 3.54-1.95 3.78 0 4.48 2.49 4.48 5.73v6.61h-3.73v-5.86c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.96H9.55V8.86Z"></path></svg>
-          <span>LinkedIn</span>
-        </a>
-      </div>
-    </nav>
-
-    <main>
-    <!-- Hero -->
-    <section class="hero-section" id="inicio" data-rupto-section="hero">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-        <source src="assets/video-header.mp4" type="video/mp4">
-      </video>
-      <div class="hero-content">
-        <p class="hero-eyebrow">DIAGNÓSTICO COMERCIAL · IA APLICADA A VENDAS E CRESCIMENTO</p>
-        <h1 class="hero-title"><strong>Sua empresa vende, mas</strong> <em>perde venda</em> todo dia por falta de estrutura.</h1>
-        <p class="hero-copy">Identificamos onde sua operação comercial está perdendo venda e usamos IA pra resolver, começando pelo gargalo que mais custa dinheiro.</p>
-        <button class="cta-btn" type="button" data-scroll-lp>Agendar Diagnóstico <span aria-hidden="true">↗︎</span></button>
-        <div class="hero-scroll-indicator" aria-hidden="true">
-          <span class="hero-scroll-line"></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Capabilities (Onde a IA faz diferença) -->
-    <section class="capabilities-section" id="solucoes" data-rupto-section="capabilities">
-      <div class="capabilities-section-inner">
-        <h2 class="section-title reveal">Onde a IA <span class="text-gradient-3 text-gradient-3--light">faz diferença</span> para você.</h2>
-
-        <div class="capabilities-layout reveal" data-capability-tabs>
-          <div class="capabilities-tab-list" aria-label="Áreas onde a IA atua na sua operação">
-            <div class="capabilities-item">
-              <button class="capabilities-tab is-active" type="button" aria-pressed="true" data-tab="chatbots">AI Chatbots</button>
-              <div class="capabilities-panel is-active" data-panel="chatbots">
-                <div class="capabilities-panel-text">
-                  <h3>AI Chatbots</h3>
-                  <p>Qualifica, agenda e responde em segundos. Um vendedor clonado, disponível 24 horas por dia, sem folga, sem café e sem segunda-feira ruim.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="14" y="16" width="120" height="64" rx="18" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5"/>
-                    <path d="M50 80 L38 98 L66 80" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5" stroke-linejoin="round"/>
-                    <rect x="34" y="36" width="66" height="7" rx="3.5" fill="currentColor" fill-opacity="0.55"/>
-                    <rect x="34" y="52" width="44" height="7" rx="3.5" fill="currentColor" fill-opacity="0.3"/>
-                    <rect x="70" y="92" width="110" height="56" rx="16" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
-                    <path d="M118 148 L128 158 L142 148" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round"/>
-                    <circle cx="146" cy="118" r="4" fill="currentColor" fill-opacity="0.55"/>
-                    <circle cx="160" cy="118" r="4" fill="currentColor" fill-opacity="0.35"/>
-                    <circle cx="174" cy="118" r="4" fill="currentColor" fill-opacity="0.2"/>
-                    <circle cx="20" cy="112" r="12" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
-                    <circle cx="16" cy="110" r="2" fill="currentColor"/>
-                    <circle cx="24" cy="110" r="2" fill="currentColor"/>
-                    <rect x="180" y="30" width="16" height="16" rx="3" fill="currentColor" fill-opacity="0.12"/>
-                    <rect x="180" y="48" width="16" height="16" rx="3" fill="currentColor" fill-opacity="0.3"/>
-                    <rect x="162" y="30" width="16" height="16" rx="3" fill="currentColor" fill-opacity="0.3"/>
-                    <rect x="162" y="48" width="16" height="16" rx="3" fill="currentColor" fill-opacity="0.7"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div class="capabilities-item">
-              <button class="capabilities-tab" type="button" aria-pressed="false" data-tab="qualificacao">Sistemas de qualificação</button>
-              <div class="capabilities-panel" data-panel="qualificacao">
-                <div class="capabilities-panel-text">
-                  <h3>Sistema de qualificação de leads</h3>
-                  <p>Encontra tudo sobre o lead, analisa se é fit, personaliza a primeira mensagem e entrega um dossiê completo já dentro do seu CRM. Sua equipe falando por mais tempo com quem pode comprar.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="30" y="18" width="140" height="112" rx="14" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5"/>
-                    <circle cx="60" cy="48" r="12" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.5"/>
-                    <path d="M42 78c4-10 12-16 18-16s14 6 18 16" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round"/>
-                    <rect x="96" y="40" width="58" height="7" rx="3.5" fill="currentColor" fill-opacity="0.5"/>
-                    <rect x="96" y="56" width="40" height="7" rx="3.5" fill="currentColor" fill-opacity="0.28"/>
-                    <rect x="42" y="98" width="112" height="7" rx="3.5" fill="currentColor" fill-opacity="0.2"/>
-                    <rect x="42" y="112" width="80" height="7" rx="3.5" fill="currentColor" fill-opacity="0.2"/>
-                    <path d="M128 108 L138 118 L156 96" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div class="capabilities-item">
-              <button class="capabilities-tab" type="button" aria-pressed="false" data-tab="prospeccao">Sistemas de prospecção</button>
-              <div class="capabilities-panel" data-panel="prospeccao">
-                <div class="capabilities-panel-text">
-                  <h3>Sistema de prospecção</h3>
-                  <p>Aborda automaticamente com mensagens personalizadas um a um, agora no automático, para listas ultrassegmentadas. Uma operação de prospecção sistemática para encher o pipeline.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="40" cy="80" r="16" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
-                    <path d="M60 76 L96 66" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="3 5"/>
-                    <path d="M60 84 L96 96" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="3 5"/>
-                    <path d="M60 80 L96 80" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="3 5"/>
-                    <circle cx="112" cy="62" r="10" fill="currentColor" fill-opacity="0.5"/>
-                    <circle cx="112" cy="80" r="10" fill="currentColor" fill-opacity="0.7"/>
-                    <circle cx="112" cy="98" r="10" fill="currentColor" fill-opacity="0.3"/>
-                    <path d="M132 62 L164 62" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5"/>
-                    <path d="M132 80 L172 80" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5"/>
-                    <path d="M132 98 L156 98" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.5"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div class="capabilities-item">
-              <button class="capabilities-tab" type="button" aria-pressed="false" data-tab="crm">CRM Automation</button>
-              <div class="capabilities-panel" data-panel="crm">
-                <div class="capabilities-panel-text">
-                  <h3>CRM Automation</h3>
-                  <p>CRM que se atualiza sozinho. Automações que preenchem campos, movem deals e criam tarefas sem ninguém clicar em nada. Seu pipeline sempre atualizado, seu forecast sempre confiável.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="30" width="46" height="100" rx="10" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5"/>
-                    <rect x="77" y="30" width="46" height="100" rx="10" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
-                    <rect x="134" y="30" width="46" height="100" rx="10" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5"/>
-                    <rect x="28" y="42" width="30" height="8" rx="4" fill="currentColor" fill-opacity="0.35"/>
-                    <rect x="85" y="42" width="30" height="8" rx="4" fill="currentColor" fill-opacity="0.6"/>
-                    <rect x="142" y="42" width="30" height="8" rx="4" fill="currentColor" fill-opacity="0.35"/>
-                    <path d="M66 60 L77 60" stroke="currentColor" stroke-width="1.5" marker-end="url(#arrow)"/>
-                    <path d="M123 100 L134 100" stroke="currentColor" stroke-width="1.5"/>
-                    <rect x="85" y="66" width="30" height="18" rx="4" fill="currentColor" fill-opacity="0.14"/>
-                    <rect x="85" y="90" width="30" height="18" rx="4" fill="currentColor" fill-opacity="0.14"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div class="capabilities-item">
-              <button class="capabilities-tab" type="button" aria-pressed="false" data-tab="mercado">Inteligência de Mercado</button>
-              <div class="capabilities-panel" data-panel="mercado">
-                <div class="capabilities-panel-text">
-                  <h3>Inteligência de Mercado</h3>
-                  <p>Monitora concorrentes, rastreia mudanças de preço e identifica empresas procurando a sua solução. Informação estratégica chegando pra você no automático, sem esforço manual.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="80" cy="70" r="38" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5"/>
-                    <path d="M107 97 L142 132" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-opacity="0.6"/>
-                    <path d="M60 78 L72 56 L84 68 L100 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
-                    <circle cx="100" cy="44" r="3" fill="currentColor"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div class="capabilities-item">
-              <button class="capabilities-tab" type="button" aria-pressed="false" data-tab="dados">Dados</button>
-              <div class="capabilities-panel" data-panel="dados">
-                <div class="capabilities-panel-text">
-                  <h3>Dados</h3>
-                  <p>Converse com os dados da sua operação como se fosse um assistente. "Qual vendedor converte melhor?" "Onde perdemos mais deals?" Respostas instantâneas, sem abrir uma planilha sequer.</p>
-                </div>
-                <div class="capabilities-illustration" aria-hidden="true">
-                  <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M30 130 L30 40" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
-                    <path d="M30 130 L170 130" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
-                    <rect x="46" y="94" width="20" height="36" rx="4" fill="currentColor" fill-opacity="0.25"/>
-                    <rect x="78" y="70" width="20" height="60" rx="4" fill="currentColor" fill-opacity="0.45"/>
-                    <rect x="110" y="50" width="20" height="80" rx="4" fill="currentColor" fill-opacity="0.65"/>
-                    <rect x="142" y="82" width="20" height="48" rx="4" fill="currentColor" fill-opacity="0.3"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p class="capabilities-closing reveal">Cada solução acima é montada depois do diagnóstico, não antes.</p>
-      </div>
-    </section>
-
-    <!-- How it works -->
-    <section class="how-section" id="como-funciona" data-rupto-section="how-it-works">
-      <div class="how-intro">
-        <h2 class="section-title reveal">Assim a gente chega <span class="text-gradient-3 text-gradient-3--light">até o gargalo certo.</span></h2>
-        <p class="section-lead reveal">Diagnóstico primeiro. Implementação depois.</p>
-      </div>
-
-      <div class="steps" data-steps-timeline>
-        <div class="steps-track" aria-hidden="true">
-          <span class="steps-track-progress"></span>
-        </div>
-
-        <div class="step is-active">
-          <div class="step-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
-          </div>
-          <div class="step-content">
-            <span class="step-badge">Pilar 01</span>
-            <h3>AI Audit</h3>
-            <p>Entramos na sua operação comercial e mapeamos onde o processo está quebrando. Você sai com clareza sobre o gargalo que mais custa dinheiro, antes de qualquer implementação.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"></path><path d="M18 17V9M13 17V5M8 17v-3"></path></svg>
-          </div>
-          <div class="step-content">
-            <span class="step-badge">Pilar 02</span>
-            <h3>Priorização</h3>
-            <p>Organizamos o que resolver primeiro com base no impacto direto no faturamento. Sem achismo, sem implementar coisa que não move o ponteiro.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <div class="step-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10"></path><path d="M12 12l6-6"></path><path d="M17 3h5v5"></path></svg>
-          </div>
-          <div class="step-content">
-            <span class="step-badge">Pilar 03</span>
-            <h3>Implementação com IA</h3>
-            <p>Montamos e operamos a solução sob medida pra cada gargalo identificado. Começando pelo mais crítico e expandindo conforme o resultado aparece.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" aria-label="Perguntas frequentes sobre a Rupto AI">
-      <div class="faq-list">
-        <h2 class="section-title reveal">Perguntas que empresários fazem <span class="text-gradient-3 text-gradient-3--light">antes de agendar.</span></h2>
-
-        <div itemscope itemtype="https://schema.org/FAQPage">
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">O que vocês fazem exatamente?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">Mapeamos sua operação, priorizamos o gargalo que mais custa dinheiro e construímos a solução de IA sob medida pra resolver ele. Você acompanha cada etapa, do diagnóstico à implementação.</p>
-            </div>
-          </div>
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">Quanto tempo leva pra ver resultado?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">O diagnóstico leva de 5 a 7 dias úteis. A implementação do primeiro sistema acontece nos 10 a 15 dias seguintes. O tempo até o primeiro resultado depende do gargalo identificado e da complexidade da operação.</p>
-            </div>
-          </div>
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">Funciona pro meu tipo de empresa?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">Se sua empresa tem processos de atendimento, qualificação, follow-up ou agendamento que dependem de pessoas pra funcionar, funciona. O diagnóstico vai mostrar exatamente onde a IA faz diferença pra você.</p>
-            </div>
-          </div>
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">Qual a diferença de vocês pra um chatbot ou ferramenta de IA?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">A maioria das ferramentas é genérica e não conhece sua operação. A gente faz o diagnóstico antes de implementar qualquer coisa. É a diferença entre tomar um remédio aleatório e ir ao médico primeiro.</p>
-            </div>
-          </div>
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">Meu problema é muito específico. Vocês conseguem resolver?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">Essa é justamente a razão do diagnóstico. Não vendemos solução pronta. Mapeamos seu problema e construímos sob medida pra ele.</p>
-            </div>
-          </div>
-          <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-            <button class="faq-question" type="button">
-              <h3 itemprop="name">Quanto custa?</h3>
-              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </button>
-            <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-              <p itemprop="text">O diagnóstico é gratuito. A partir do que ele revelar, montamos uma proposta sob medida pra sua operação. Agende uma conversa pra entender melhor.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Booking / final CTA -->
-    <section id="lp-form">
-      <div class="booking-section">
-        <h2 class="section-title booking-title reveal">Agende uma conversa</h2>
-        <p class="section-lead reveal">Escolha um horário pra falar com a nossa equipe.</p>
-      </div>
-
-      <div class="booking-widget-wrap">
-        <div id="my-cal-inline-site"></div>
-      </div>
-    </section>
-    </main>
-
-    <footer>
-      <div class="footer-inner">
-        <div class="footer-top">
-          <div class="footer-brand">
-            <img src="assets/rupto-logo.svg" alt="Rupto AI" width="24" height="24">
-            <span class="footer-brand-name">Rupto AI</span>
-          </div>
-          <p class="footer-copy">© 2026 Rupto AI · Todos os direitos reservados</p>
-        </div>
-        <p class="footer-desc">Pare de perder venda por falta de estrutura.</p>
-        <div class="footer-links">
-          <a href="https://www.linkedin.com/company/ruptoai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </div>
-      </div>
-    </footer>
+<nav>
+  <div class="wrap">
+    <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="brand"><img src="assets/img/rupto-logo.svg" alt="">RUPTO AI</a>
+    <a href="#entrar" class="navcta">Diagnóstico Gratuito</a>
   </div>
+</nav>
 
-  <script src="js/main.js?v=fece0d565f"></script>
-</body>
-</html>
+<!-- HERO -->
+<header class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="eyebrow" style="visibility:hidden">Rupto AI</div>
+    <h1>Sua operação trava. A gente descobre onde.</h1>
+    <p class="sub">A Rupto entra na sua empresa, mapeia onde o processo quebra e implementa IA pra resolver. Começando pelo que mais custa dinheiro.</p>
+    <div class="ctas" style="flex-direction:column">
+      <a href="#entrar" class="btn btn-solid">Agendar Diagnóstico →</a>
+      <span class="pricetag">Diagnóstico gratuito · 30 minutos</span>
+    </div>
+  </div>
+</header>
+
+<!-- O QUE A GENTE FAZ -->
+<section id="dentro">
+  <div class="wrap">
+    <div class="slabel">O que acontece quando a Rupto entra</div>
+    <h2 class="big">Três movimentos. Do diagnóstico ao resultado.</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pn">01</div>
+        <h3>AI Audit</h3>
+        <p>Antes de implementar qualquer coisa, mapeamos onde sua operação tá sangrando. Você sai sabendo exatamente o que resolver primeiro.</p>
+      </div>
+      <div class="pillar">
+        <div class="pn">02</div>
+        <h3>Priorização</h3>
+        <p>Organizamos por impacto direto no faturamento. Sem achismo, sem implementar coisa que não move o ponteiro.</p>
+      </div>
+      <div class="pillar">
+        <div class="pn">03</div>
+        <h3>Implementação com&nbsp;IA</h3>
+        <p>Montamos e operamos a solução sob medida. Começando pelo mais crítico, expandindo conforme o resultado aparece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section>
+  <div class="wrap">
+    <div class="slabel">A real</div>
+    <div class="manifesto">Enquanto você continua operando no manual, sua concorrência já tem um sistema fazendo isso por ela enquanto dorme.</div>
+  </div>
+</section>
+
+<!-- OBJEÇÕES -->
+<section id="duvidas">
+  <div class="wrap">
+    <div class="slabel">Antes de você inventar desculpa</div>
+    <div style="margin-top:18px">
+      <div class="obj"><div class="q">Já tentei ferramenta de IA e não funcionou.</div><div class="a">Porque ninguém mapeou o problema certo antes de implementar. A gente começa pelo <b>diagnóstico</b>, não pela ferramenta.</div></div>
+      <div class="obj"><div class="q">Minha operação é muito específica.</div><div class="a">Essa é exatamente a razão do diagnóstico. Não vendemos solução pronta. Mapeamos o seu problema e construímos <b>sob medida</b>.</div></div>
+      <div class="obj"><div class="q">Não tenho time técnico interno.</div><div class="a">Não precisa. A gente monta, opera e mantém. <b>Você não toca em nada.</b></div></div>
+      <div class="obj"><div class="q">Será que vale o investimento?</div><div class="a">O diagnóstico é <b>gratuito</b>. Você só investe depois de saber exatamente o que vai resolver.</div></div>
+      <div class="obj"><div class="q">E se não funcionar pra mim?</div><div class="a">O diagnóstico já responde isso. Se não tiver fit, a gente fala antes de qualquer proposta. <b>Sem enrolação.</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="entrar">
+  <div class="wrap">
+    <div class="offer">
+      <div class="eyebrow" style="margin-bottom:16px">Rupto AI</div>
+      <div class="price">Diagnóstico Gratuito</div>
+      <div class="cancel">30 minutos · Você sai com clareza sobre o gargalo número 1 da sua operação</div>
+
+      <!-- Cal inline embed code begins -->
+      <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-diagnostico"></div>
+      <script type="text/javascript">
+        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+        Cal("init", "diagnostico", {origin:"https://app.cal.com"});
+        Cal.config = Cal.config || {};
+        Cal.config.forwardQueryParams = true;
+
+        Cal.ns.diagnostico("inline", {
+          elementOrSelector:"#my-cal-inline-diagnostico",
+          config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
+          calLink: "whojuliooliveira/diagnostico",
+        });
+
+      Cal.ns.diagnostico("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+      </script>
+      <!-- Cal inline embed code ends -->
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section>
+  <div class="wrap final">
+    <div class="eyebrow" style="margin-bottom:16px">O gargalo continua ativo</div>
+    <h2>Cada dia que passa, ele drena dinheiro.</h2>
+    <p>Você já sabe que tem um problema. Agora é só marcar 30 minutos pra descobrir onde ele está.</p>
+    <div class="ctas">
+      <a href="#entrar" class="btn btn-solid">Agendar Diagnóstico →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brandmark">
+        <img src="assets/img/rupto-logo.svg" alt="">
+        <div class="b">RUPTO AI</div>
+      </div>
+      <a href="https://www.linkedin.com/company/ruptoai" target="_blank" rel="noopener" class="social">LinkedIn ↗</a>
+    </div>
+    <div class="bottom">
+      <div class="f">© 2026 Rupto AI · Todos os direitos reservados</div>
+      <div class="legal">
+        <a href="legal/termos-de-uso.html">Termos de uso</a>
+        <a href="legal/politica-de-privacidade.html">Política de privacidade</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  if('scrollRestoration' in history){history.scrollRestoration='manual'}
+  if(location.hash){history.replaceState(null,'',location.pathname+location.search);window.scrollTo(0,0)}
+
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+  document.querySelectorAll('section .wrap > *, .hero .wrap > *').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%4*40)+'ms';io.observe(el)});
+</script>
+
+
+</body></html>
