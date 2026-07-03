@@ -43,7 +43,7 @@
 
 <style>
   :root{
-    --bg:#000;--fg:#F2F2F2;--muted:#BBB;--dim:#888;--line:#2A2A2A;--line2:#1A1A1A;--card:#0A0A0A;
+    --bg:#000;--fg:#F2F2F2;--muted:#BBB;--dim:#9C9C9C;--line:#2A2A2A;--line2:#1A1A1A;--card:#0A0A0A;
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:"Helvetica Neue",Arial,sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -174,6 +174,7 @@
   </div>
 </nav>
 
+<main>
 <!-- HERO -->
 <header class="hero">
   <div class="glow"></div>
@@ -243,22 +244,8 @@
       <div class="price">Diagnóstico Gratuito</div>
       <div class="cancel">30 minutos · Você sai com clareza sobre o gargalo número 1 da sua operação</div>
 
-      <!-- Cal inline embed code begins -->
+      <!-- Cal inline embed code begins (lazy-loaded on scroll into view) -->
       <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-diagnostico"></div>
-      <script type="text/javascript">
-        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-        Cal("init", "diagnostico", {origin:"https://app.cal.com"});
-        Cal.config = Cal.config || {};
-        Cal.config.forwardQueryParams = true;
-
-        Cal.ns.diagnostico("inline", {
-          elementOrSelector:"#my-cal-inline-diagnostico",
-          config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
-          calLink: "whojuliooliveira/diagnostico",
-        });
-
-      Cal.ns.diagnostico("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-      </script>
       <!-- Cal inline embed code ends -->
     </div>
   </div>
@@ -275,6 +262,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap">
@@ -308,9 +296,28 @@
     burger.setAttribute('aria-expanded',open?'true':'false');
   });
   document.getElementById('mobilemenu-cta').addEventListener('click',closeMenu);
+  document.querySelectorAll('a[href="#entrar"]').forEach(a=>a.addEventListener('click',()=>{if(typeof loadCal==='function')loadCal()}));
 
   const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
   document.querySelectorAll('section .wrap > *, .hero .wrap > *').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%4*40)+'ms';io.observe(el)});
+
+  let calLoaded=false;
+  function loadCal(){
+    if(calLoaded)return;
+    calLoaded=true;
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "diagnostico", {origin:"https://app.cal.com"});
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+    Cal.ns.diagnostico("inline", {
+      elementOrSelector:"#my-cal-inline-diagnostico",
+      config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
+      calLink: "whojuliooliveira/diagnostico",
+    });
+    Cal.ns.diagnostico("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+  }
+  const calIo=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){loadCal();calIo.disconnect()}}),{rootMargin:'400px'});
+  calIo.observe(document.getElementById('entrar'));
 </script>
 
 
