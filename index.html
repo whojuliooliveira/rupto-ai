@@ -68,6 +68,22 @@
   .navcta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--fg);background:var(--fg);color:#000;border-radius:2px;padding:9px 16px}
   .navcta:hover{background:#fff}
 
+  .burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:34px;height:34px;background:transparent;border:1px solid var(--line);border-radius:2px;cursor:pointer}
+  .burger span{display:block;width:16px;height:1.5px;background:var(--fg);margin:0 auto;transition:.2s}
+  .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+  .mobilemenu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(0,0,0,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2);z-index:49;padding:22px 28px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:.2s}
+  .mobilemenu.open{opacity:1;transform:translateY(0);pointer-events:auto}
+  .mobilemenu .navcta{display:block;text-align:center;padding:14px 16px}
+
+  @media(max-width:640px){
+    .navcta{display:none}
+    .burger{display:flex}
+    .mobilemenu{display:block}
+  }
+
   .hero{position:relative;padding:92px 0 70px;overflow:hidden;text-align:center}
   .glow{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:980px;height:780px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 60%);pointer-events:none}
   .hero .wrap{position:relative;z-index:2}
@@ -134,6 +150,13 @@
   .reveal.in{opacity:1;transform:none}
 
   @media(max-width:760px){.pillars{grid-template-columns:1fr}.offer{padding:36px 24px}section{padding:58px 0}.pillar h3{white-space:normal}}
+
+  @media(max-width:640px){
+    .hero{min-height:calc(100dvh - 60px);display:flex;align-items:center;padding:40px 0}
+    .offer{padding:28px 16px;overflow:hidden}
+    .offer .price{font-size:5vw;white-space:nowrap;letter-spacing:-.02em}
+    .offer .cancel{font-size:10px;line-height:1.5;max-width:92%;margin-left:auto;margin-right:auto}
+  }
 </style>
 </head>
 <body>
@@ -142,6 +165,10 @@
   <div class="wrap">
     <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="brand"><img src="assets/img/rupto-logo.svg" alt="">RUPTO AI</a>
     <a href="#entrar" class="navcta">Diagnóstico Gratuito</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobilemenu" id="mobilemenu">
+    <a href="#entrar" class="navcta" id="mobilemenu-cta">Diagnóstico Gratuito</a>
   </div>
 </nav>
 
@@ -269,6 +296,16 @@
 <script>
   if('scrollRestoration' in history){history.scrollRestoration='manual'}
   if(location.hash){history.replaceState(null,'',location.pathname+location.search);window.scrollTo(0,0)}
+
+  const burger=document.getElementById('burger');
+  const mobilemenu=document.getElementById('mobilemenu');
+  function closeMenu(){burger.classList.remove('open');mobilemenu.classList.remove('open');burger.setAttribute('aria-expanded','false')}
+  burger.addEventListener('click',()=>{
+    const open=burger.classList.toggle('open');
+    mobilemenu.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.getElementById('mobilemenu-cta').addEventListener('click',closeMenu);
 
   const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
   document.querySelectorAll('section .wrap > *, .hero .wrap > *').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%4*40)+'ms';io.observe(el)});
