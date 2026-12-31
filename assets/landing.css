@@ -223,7 +223,13 @@ a:focus-visible {
 }
 
 .oferta h2 {
-  font-size: clamp(34px, 4.3vw, 58px);
+  max-width: 10em;
+  font-size: clamp(32px, 4.4vw, 50px);
+  line-height: 1.1;
+}
+
+.oferta h2 em {
+  display: block;
 }
 
 .texto-menor {
@@ -264,6 +270,10 @@ a:focus-visible {
 @media (max-width: 720px) {
   .duas {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .oferta h2 {
+    font-size: clamp(29px, 9.2vw, 34px);
   }
 
   .fundador-foto {
