@@ -139,13 +139,40 @@
       </div>
     </section>
 
-    <section aria-labelledby="titulo-julio">
+    <section class="quem-cuida" aria-labelledby="titulo-julio">
       <div class="duas fundador">
         <div class="fundador-texto">
           <h2 id="titulo-julio">Você fala <em>direto comigo.</em></h2>
           <p>Sou o Julio. Antes de anunciar, entendo o que dá margem, o que você quer vender mais e onde o cliente desiste. Depois, decido o que testar, manter e cortar.</p>
         </div>
-        <img class="fundador-foto" src="assets/img/julio-oliveira-pb.webp" alt="Julio Oliveira" width="800" height="1432" loading="lazy" decoding="async">
+        <svg class="fundador-foto" viewBox="0 90 800 895" role="img" aria-label="Julio Oliveira">
+          <defs>
+            <filter id="borda-retrato">
+              <feGaussianBlur stdDeviation="1.3"/>
+            </filter>
+            <filter id="borda-cabelo">
+              <feGaussianBlur stdDeviation="6"/>
+            </filter>
+            <mask id="silhueta-julio" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="1100">
+              <path fill="white" filter="url(#borda-cabelo)" d="
+                M266 454 C250 432 248 389 249 361 Q254 340 275 307
+                Q307 279 346 264 Q382 247 426 263 Q490 276 518 308
+                C544 337 560 378 534 451 Z"/>
+              <path fill="white" filter="url(#borda-retrato)" d="
+                M261 484 Q259 433 271 403 L525 403 Q538 428 537 481
+                C555 477 568 485 564 506 L558 539 Q557 550 546 560
+                Q534 579 521 577 Q518 608 506 628 Q504 675 508 707
+                Q508 713 518 713 Q531 713 539 725 Q553 729 565 741
+                Q605 760 651 774 Q686 784 705 795 L736 813
+                Q757 852 770 893 L798 993 H22 L46 896 Q58 851 78 814
+                Q123 783 167 771 Q214 756 239 743 Q255 731 271 727
+                Q276 718 291 715 Q301 712 300 702 Q304 664 301 630
+                Q288 607 284 582 Q268 582 253 555 Q247 546 244 512
+                Q230 480 261 484 Z"/>
+            </mask>
+          </defs>
+          <image href="assets/img/julio-oliveira-pb.webp" width="800" height="1432" mask="url(#silhueta-julio)"/>
+        </svg>
       </div>
     </section>
 

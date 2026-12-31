@@ -192,6 +192,28 @@ a:focus-visible {
   overflow: visible;
 }
 
+/* Uma onda curta percorre as fileiras sem deslocar os traços do desenho. */
+@media (prefers-reduced-motion: no-preference) {
+  .funil circle {
+    animation: onda-funil 6s ease-in-out infinite;
+  }
+
+  .etapa:first-child circle:nth-child(n+5)  { animation-delay: -5.5s; }
+  .etapa:first-child circle:nth-child(n+8)  { animation-delay: -5s; }
+  .etapa:first-child circle:nth-child(n+11) { animation-delay: -4.5s; }
+  .etapa:nth-child(2) circle                { animation-delay: -4s; }
+  .etapa:nth-child(2) circle:nth-child(3)   { animation-delay: -3.5s; }
+  .etapa:nth-child(2) g circle              { animation-delay: -3s; }
+  .etapa:nth-child(2) g circle + circle     { animation-delay: -2.5s; }
+  .etapa:nth-child(3) circle                { animation-delay: -2s; }
+  .etapa:nth-child(3) circle + circle       { animation-delay: -1.5s; }
+}
+
+@keyframes onda-funil {
+  0%, 48%, 100% { transform: translateY(0); }
+  21% { transform: translateY(2.6px); }
+}
+
 .tx {
   align-self: center;
   max-width: 23em;
@@ -213,6 +235,29 @@ a:focus-visible {
   color: var(--amarelo);
   font: 500 clamp(36px, 4.6vw, 50px) / 1.2 Caveat, cursive;
   text-align: center;
+}
+
+/* Reserva espaço para o título e a legenda conforme a altura da janela. */
+#titulo-funil {
+  scroll-margin-top: clamp(16px, 10svh - 32px, 128px);
+}
+
+@media (min-width: 721px) {
+  section[aria-labelledby="titulo-funil"] {
+    padding-block: clamp(32px, 10svh - 32px, 128px);
+  }
+
+  .funil {
+    margin-top: clamp(22px, 4svh, 76px);
+  }
+
+  .etapa {
+    min-height: clamp(132px, 24svh - 10px, 250px);
+  }
+
+  .tx {
+    padding-block: clamp(8px, 5svh - 24px, 16px);
+  }
 }
 
 .duas {
@@ -238,6 +283,14 @@ a:focus-visible {
   font-size: clamp(16px, 1.1vw + 8px, 18px);
 }
 
+.quem-cuida {
+  padding-block: 0;
+}
+
+.fundador-texto {
+  padding-block: clamp(72px, 10vw, 128px);
+}
+
 .fundador-texto p {
   max-width: 29em;
   margin-top: 22px;
@@ -245,12 +298,10 @@ a:focus-visible {
 
 .fundador-foto {
   display: block;
-  justify-self: end;
-  width: min(100%, 370px);
+  place-self: end center;
+  width: min(100%, 480px);
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center 37%;
+  overflow: hidden;
 }
 
 .final {
@@ -276,8 +327,13 @@ a:focus-visible {
     font-size: clamp(29px, 9.2vw, 34px);
   }
 
+  .fundador-texto {
+    padding-bottom: 0;
+  }
+
   .fundador-foto {
-    justify-self: start;
+    width: min(100%, 400px);
+    margin-top: -24px;
   }
 }
 
