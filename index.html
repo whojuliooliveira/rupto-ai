@@ -1,324 +1,159 @@
-  <!DOCTYPE html><html lang="pt-BR"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rupto AI · Diagnóstico gratuito de IA para sua operação</title>
-<meta name="description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
-<meta name="keywords" content="inteligência artificial para empresas, consultoria de IA, automação de processos, IA para vendas, diagnóstico de operação, implementação de IA, Rupto AI">
-<meta name="author" content="Rupto AI">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://ruptoai.com/">
-
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rupto AI">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://ruptoai.com/">
-<meta property="og:title" content="Rupto AI · Diagnóstico gratuito de IA para sua operação">
-<meta property="og:description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
-<meta property="og:image" content="https://ruptoai.com/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rupto AI · Diagnóstico gratuito de IA para sua operação">
-<meta name="twitter:description" content="A Rupto AI mapeia onde sua operação trava e implementa IA para resolver, começando pelo que mais custa dinheiro. Diagnóstico gratuito de 30 minutos.">
-<meta name="twitter:image" content="https://ruptoai.com/og-image.jpg">
-
-<link rel="icon" type="image/svg+xml" href="assets/img/rupto-favicon.svg">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Rupto AI",
-  "url": "https://ruptoai.com/",
-  "logo": "https://ruptoai.com/assets/img/rupto-logo.svg",
-  "description": "Consultoria que mapeia gargalos operacionais e implementa soluções de inteligência artificial para empresas.",
-  "sameAs": [
-    "https://www.linkedin.com/company/ruptoai"
-  ]
-}
-</script>
-
-<style>
-  :root{
-    --bg:#000;--fg:#F2F2F2;--muted:#BBB;--dim:#9C9C9C;--line:#2A2A2A;--line2:#1A1A1A;--card:#0A0A0A;
-    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:"Helvetica Neue",Arial,sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--fg);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-  h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:.98}
-  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
-  p{color:var(--muted)}
-  .strong{color:var(--fg);font-weight:700}
-
-  nav{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{font-family:var(--mono);font-size:12px;letter-spacing:.24em;color:var(--fg);display:flex;align-items:center;gap:9px}
-  .brand img{height:20px;width:auto;display:block}
-  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:14px 26px;border-radius:2px;transition:.2s;display:inline-block;cursor:pointer;border:1px solid var(--fg)}
-  .btn-solid{background:var(--fg);color:#000}
-  .btn-solid:hover{background:#fff;transform:translateY(-1px)}
-  .btn-ghost{background:transparent;color:var(--muted);border-color:var(--line)}
-  .btn-ghost:hover{border-color:var(--fg);color:var(--fg)}
-  .navcta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--fg);background:var(--fg);color:#000;border-radius:2px;padding:9px 16px}
-  .navcta:hover{background:#fff}
-
-  .burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:34px;height:34px;background:transparent;border:1px solid var(--line);border-radius:2px;cursor:pointer}
-  .burger span{display:block;width:16px;height:1.5px;background:var(--fg);margin:0 auto;transition:.2s}
-  .burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-  .burger.open span:nth-child(2){opacity:0}
-  .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-
-  .mobilemenu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(0,0,0,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2);z-index:49;padding:22px 28px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:.2s}
-  .mobilemenu.open{opacity:1;transform:translateY(0);pointer-events:auto}
-  .mobilemenu .navcta{display:block;text-align:center;padding:14px 16px}
-
-  @media(max-width:640px){
-    .navcta{display:none}
-    .burger{display:flex}
-    .mobilemenu{display:block}
-  }
-
-  .hero{position:relative;padding:92px 0 70px;overflow:hidden;text-align:center}
-  .glow{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:980px;height:780px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 60%);pointer-events:none}
-  .hero .wrap{position:relative;z-index:2}
-  .hero h1{font-size:clamp(40px,7.5vw,88px);text-transform:uppercase;max-width:19ch;margin:14px auto 0}
-  .hero .sub{margin:24px auto 0;max-width:56ch;font-size:18px;line-height:1.55}
-  .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;justify-content:center;align-items:center}
-  .pricetag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
-  .pricetag b{color:var(--fg)}
-
-  section{padding:74px 0;border-top:1px solid var(--line2)}
-  .slabel{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
-  .big{font-size:clamp(28px,4.6vw,50px);text-transform:uppercase;max-width:22ch}
-  .lead{margin-top:18px;max-width:62ch;font-size:17px;line-height:1.6}
-
-  /* pilares */
-  .pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2);margin-top:40px}
-  .pillar{background:var(--bg);padding:34px 30px}
-  .pillar .pn{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.1em;margin-bottom:14px}
-  .pillar h3{font-size:21px;color:var(--fg);letter-spacing:-.02em;line-height:1.1;text-transform:uppercase;white-space:nowrap}
-  .pillar p{font-size:14.5px;margin-top:12px;line-height:1.55}
-
-  /* manifesto */
-  .manifesto{font-size:clamp(24px,3.6vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.12;color:var(--fg);max-width:20ch}
-
-  /* objeções */
-  .obj{border-top:1px solid var(--line2);padding:24px 0}
-  .obj:first-of-type{border-top:none}
-  .obj .q{font-size:19px;font-weight:800;color:var(--fg);letter-spacing:-.02em}
-  .obj .a{font-size:16px;color:var(--muted);margin-top:8px;max-width:62ch;line-height:1.55}
-  .obj .a b{color:var(--fg)}
-
-  /* oferta */
-  .offer{border:1px solid #555;border-radius:5px;background:#0d0d0d;padding:48px 44px;text-align:center;max-width:1040px;margin:0 auto}
-  .offer .price{font-size:40px;font-weight:800;letter-spacing:-.03em;color:var(--fg);line-height:1.15;max-width:22ch;margin:0 auto;text-transform:uppercase}
-  .offer .price small{font-size:18px;font-weight:400;color:var(--dim);letter-spacing:0}
-  .offer .cancel{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:14px}
-  .offer ul{list-style:none;text-align:left;max-width:420px;margin:30px auto 0}
-  .offer li{font-size:15px;color:var(--muted);padding:11px 0;border-top:1px solid var(--line2);display:flex;gap:10px}
-  .offer li:first-child{border-top:none}
-  .offer li:before{content:"›";color:var(--dim)}
-  .offer li b{color:var(--fg)}
-  .offer .btn{margin-top:30px}
-  #my-cal-inline-diagnostico{height:700px;margin-top:36px;border-radius:4px;overflow:visible}
-
-  .final{text-align:center;padding:100px 0}
-  .final h2{font-size:clamp(34px,6.5vw,80px);text-transform:uppercase}
-  .final p{margin:22px auto 0;max-width:46ch;font-size:17px}
-
-  footer{border-top:1px solid var(--line2);padding:26px 0}
-  footer .wrap{display:flex;flex-direction:column;gap:16px}
-  footer .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-  footer .brandmark{display:flex;align-items:center;gap:8px;opacity:.55}
-  footer .brandmark img{height:13px;width:auto;display:block;filter:grayscale(1) brightness(1.6) opacity(.8)}
-  footer .b{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
-  footer .social{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);transition:.2s}
-  footer .social:hover{color:var(--fg)}
-  footer .bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line2);padding-top:16px}
-  footer .f{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;opacity:.7}
-  footer .legal{display:flex;gap:18px;flex-wrap:wrap}
-  footer .legal a{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;opacity:.7;transition:.2s}
-  footer .legal a:hover{opacity:1;color:var(--fg)}
-
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  @media(max-width:760px){.pillars{grid-template-columns:1fr}.offer{padding:36px 24px}section{padding:58px 0}.pillar h3{white-space:normal}}
-
-  @media(max-width:640px){
-    .hero{min-height:calc(100dvh - 60px);display:flex;align-items:center;padding:40px 0}
-    .offer{padding:28px 16px;overflow:hidden}
-    .offer .price{font-size:5vw;white-space:nowrap;letter-spacing:-.02em}
-    .offer .cancel{font-size:10px;line-height:1.5;max-width:92%;margin-left:auto;margin-right:auto}
-    footer .legal{display:none}
-    footer .bottom{justify-content:center;text-align:center}
-  }
-</style>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rupto | Seu anúncio traz cliente ou curioso?</title>
+  <meta name="description" content="A Rupto cria seus anúncios, filtra quem pede orçamento e organiza os retornos.">
+  <meta property="og:title" content="Seu anúncio traz cliente ou curioso?">
+  <meta property="og:description" content="A Rupto cria seus anúncios, filtra quem pede orçamento e organiza os retornos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="theme-color" content="#0D0D0C">
+  <link rel="canonical" href="https://ruptoai.com/">
+  <meta property="og:site_name" content="Rupto">
+  <meta property="og:url" content="https://ruptoai.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/img/rupto-favicon.svg">
+  <link rel="stylesheet" href="assets/landing.css">
+  <script src="assets/landing.js" defer></script>
 </head>
 <body>
+  <header class="topo">
+    <svg class="marca" width="24" height="36" viewBox="0 0 524 797" role="img" aria-label="Rupto">
+      <path d="M302.5 266.5L523.5 87V295.5L393.5 402L523.5 505.5V712L426.5 633L222.5 796.5V534L0 710V506.5L128.5 402L0 293.5V87.5L98.5 167L302.5 0V266.5ZM222.5 330V531.5L302 478.5V267.5L222.5 330Z"/>
+    </svg>
+  </header>
 
-<nav>
-  <div class="wrap">
-    <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="brand"><img src="assets/img/rupto-logo.svg" alt="">RUPTO AI</a>
-    <a href="#entrar" class="navcta">Diagnóstico Gratuito</a>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
-  <div class="mobilemenu" id="mobilemenu">
-    <a href="#entrar" class="navcta" id="mobilemenu-cta">Diagnóstico Gratuito</a>
-  </div>
-</nav>
+  <main>
+    <section class="hero" aria-labelledby="titulo-topo">
+      <h1 id="titulo-topo">Seu anúncio traz cliente ou <em>curioso?</em></h1>
+      <p>Testamos seus anúncios, filtramos os contatos e acompanhamos o que vira cliente. Para negócios locais que vendem por orçamento, visita ou horário marcado.</p>
+      <a class="bt" href="#conversa" data-agendar>Marcar uma conversa</a>
+    </section>
 
-<main>
-<!-- HERO -->
-<header class="hero">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div class="eyebrow" style="visibility:hidden">Rupto AI</div>
-    <h1>Sua operação trava. A gente descobre onde.</h1>
-    <p class="sub">A Rupto entra na sua empresa, mapeia onde o processo quebra e implementa IA pra resolver. Começando pelo que mais custa dinheiro.</p>
-    <div class="ctas" style="flex-direction:column">
-      <a href="#entrar" class="btn btn-solid">Agendar Diagnóstico →</a>
-      <span class="pricetag">Diagnóstico gratuito · 30 minutos</span>
-    </div>
-  </div>
-</header>
+    <section class="grafite" aria-labelledby="titulo-problema">
+      <h2 id="titulo-problema" class="titulo-contido">Você paga pelo anúncio. <em>O&nbsp;concorrente fecha a venda.</em></h2>
+      <p class="lead">Se a resposta demora, colocar mais verba só faz você perder mais gente.</p>
 
-<!-- O QUE A GENTE FAZ -->
-<section id="dentro">
-  <div class="wrap">
-    <div class="slabel">O que acontece quando a Rupto entra</div>
-    <h2 class="big">Três movimentos. Do diagnóstico ao resultado.</h2>
-    <div class="pillars">
-      <div class="pillar">
-        <div class="pn">01</div>
-        <h3>AI Audit</h3>
-        <p>Antes de implementar qualquer coisa, mapeamos onde sua operação tá sangrando. Você sai sabendo exatamente o que resolver primeiro.</p>
+      <svg class="perda pc" viewBox="0 0 680 108" role="img" aria-label="viu o anúncio, chamou, esperou, comprou de outro">
+        <g class="mao" font-size="29" text-anchor="middle">
+          <text x="80" y="58">viu o anúncio</text>
+          <text x="250" y="58">chamou</text>
+          <text x="389" y="58">esperou</text>
+          <text class="mao-destaque" x="574" y="58">comprou de outro</text>
+        </g>
+        <path class="traco" d="M162 50Q178 46 194 50M186 42L196 50L186 58M299 50Q315 46 331 50M323 42L333 50L323 58M443 50Q458 46 474 50M466 42L476 50L466 58"/>
+        <path class="traco am" d="M495 74Q571 68 657 75M505 82Q577 77 645 83"/>
+      </svg>
+
+      <svg class="perda cel" viewBox="0 0 250 330" role="img" aria-label="viu o anúncio, chamou, esperou, comprou de outro">
+        <g class="mao" font-size="34" text-anchor="middle">
+          <text x="125" y="34">viu o anúncio</text>
+          <text x="125" y="122">chamou</text>
+          <text x="125" y="210">esperou</text>
+          <text class="mao-destaque" x="125" y="298">comprou de outro</text>
+        </g>
+        <path class="traco" d="M125 50Q129 66 125 84M117 76L125 86L133 76M125 138Q121 154 125 172M117 164L125 174L133 164M125 226Q129 242 125 260M117 252L125 262L133 252"/>
+        <path class="traco am" d="M27 312Q125 306 221 313M38 321Q128 316 212 322"/>
+      </svg>
+    </section>
+
+    <section aria-labelledby="titulo-funil">
+      <h2 id="titulo-funil" class="titulo-contido">Do anúncio <em>ao cliente.</em></h2>
+      <div class="funil">
+        <div class="etapa">
+          <div class="des" aria-hidden="true">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+              <path class="traco" d="M2 1Q50 6 98 1M2 1Q12 52 26 100M98 1Q87 52 74 100M26 100Q50 96 74 100"/>
+            </svg>
+            <svg viewBox="0 0 100 100" class="pontos">
+              <circle cx="22" cy="20" r="3"/>
+              <circle cx="40" cy="16" r="3"/>
+              <circle cx="60" cy="22" r="3"/>
+              <circle cx="78" cy="17" r="3"/>
+              <circle cx="32" cy="38" r="3"/>
+              <circle cx="51" cy="40" r="3"/>
+              <circle cx="70" cy="37" r="3"/>
+              <circle cx="35" cy="62" r="3"/>
+              <circle cx="50" cy="66" r="3"/>
+              <circle cx="64" cy="59" r="3"/>
+              <circle cx="42" cy="82" r="3"/>
+              <circle cx="59" cy="81" r="3"/>
+            </svg>
+          </div>
+          <div class="tx">
+            <h3><span class="num">1.</span> Atrair</h3>
+            <p>Definimos a oferta, testamos anúncios diferentes e mantemos os que funcionam.</p>
+          </div>
+        </div>
+
+        <div class="etapa">
+          <div class="des" aria-hidden="true">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+              <path class="traco" d="M26 0Q33 52 40 100M74 0Q67 52 60 100M40 100Q50 97 60 100M75 44Q84 41 94 46M88 39L95 46L87 52"/>
+            </svg>
+            <svg viewBox="0 0 100 100" class="pontos">
+              <circle cx="41" cy="18" r="3"/>
+              <circle cx="58" cy="22" r="3"/>
+              <circle cx="48" cy="42" r="3"/>
+              <g class="pontos-destaque">
+                <circle cx="50" cy="66" r="3.4"/>
+                <circle cx="49" cy="84" r="3.4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="tx">
+            <h3><span class="num">2.</span> Filtrar</h3>
+            <p>Antes de chegar até você, a pessoa diz o que procura, onde mora e para quando precisa.</p>
+          </div>
+        </div>
+
+        <div class="etapa">
+          <div class="des" aria-hidden="true">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+              <path class="traco" d="M40 0Q39 40 40 74M60 0Q61 40 60 74"/>
+              <path class="traco am" d="M50 78Q51 88 50 97M45 91L50 98L55 91"/>
+            </svg>
+            <svg viewBox="0 0 100 100" class="pontos-destaque">
+              <circle cx="50" cy="22" r="3.4"/>
+              <circle cx="50" cy="50" r="3.4"/>
+            </svg>
+          </div>
+          <div class="tx">
+            <h3><span class="num">3.</span> Acompanhar</h3>
+            <p>Você recebe o contato na hora. O que vira cliente ajuda a decidir o próximo teste.</p>
+          </div>
+        </div>
+
+        <p class="funil-cliente">cliente</p>
       </div>
-      <div class="pillar">
-        <div class="pn">02</div>
-        <h3>Priorização</h3>
-        <p>Organizamos por impacto direto no faturamento. Sem achismo, sem implementar coisa que não move o ponteiro.</p>
+    </section>
+
+    <section class="grafite oferta" aria-labelledby="titulo-oferta">
+      <div class="duas">
+        <h2 id="titulo-oferta">A Rupto não cobra por <em>curioso.</em></h2>
+        <div>
+          <p>Você paga uma entrada para montarmos tudo. Depois, paga por contato qualificado: alguém da sua região, que quer o que você vende e recebeu um orçamento ou foi até a sua empresa.</p>
+          <p class="texto-menor">A verba dos anúncios é separada e vai direto para a Meta.</p>
+        </div>
       </div>
-      <div class="pillar">
-        <div class="pn">03</div>
-        <h3>Implementação com&nbsp;IA</h3>
-        <p>Montamos e operamos a solução sob medida. Começando pelo mais crítico, expandindo conforme o resultado aparece.</p>
+    </section>
+
+    <section aria-labelledby="titulo-julio">
+      <div class="duas fundador">
+        <div class="fundador-texto">
+          <h2 id="titulo-julio">Você fala <em>direto comigo.</em></h2>
+          <p>Sou o Julio. Antes de anunciar, entendo o que dá margem, o que você quer vender mais e onde o cliente desiste. Depois, decido o que testar, manter e cortar.</p>
+        </div>
+        <img class="fundador-foto" src="assets/img/julio-oliveira-pb.webp" alt="Julio Oliveira" width="800" height="1432" loading="lazy" decoding="async">
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- MANIFESTO -->
-<section>
-  <div class="wrap">
-    <div class="slabel">A real</div>
-    <div class="manifesto">Enquanto você continua operando no manual, sua concorrência já tem um sistema fazendo isso por ela enquanto dorme.</div>
-  </div>
-</section>
-
-<!-- OBJEÇÕES -->
-<section id="duvidas">
-  <div class="wrap">
-    <div class="slabel">Antes de você inventar desculpa</div>
-    <div style="margin-top:18px">
-      <div class="obj"><div class="q">Já tentei ferramenta de IA e não funcionou.</div><div class="a">Porque ninguém mapeou o problema certo antes de implementar. A gente começa pelo <b>diagnóstico</b>, não pela ferramenta.</div></div>
-      <div class="obj"><div class="q">Minha operação é muito específica.</div><div class="a">Essa é exatamente a razão do diagnóstico. Não vendemos solução pronta. Mapeamos o seu problema e construímos <b>sob medida</b>.</div></div>
-      <div class="obj"><div class="q">Não tenho time técnico interno.</div><div class="a">Não precisa. A gente monta, opera e mantém. <b>Você não toca em nada.</b></div></div>
-      <div class="obj"><div class="q">Será que vale o investimento?</div><div class="a">O diagnóstico é <b>gratuito</b>. Você só investe depois de saber exatamente o que vai resolver.</div></div>
-      <div class="obj"><div class="q">E se não funcionar pra mim?</div><div class="a">O diagnóstico já responde isso. Se não tiver fit, a gente fala antes de qualquer proposta. <b>Sem enrolação.</b></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- OFERTA -->
-<section id="entrar">
-  <div class="wrap">
-    <div class="offer">
-      <div class="eyebrow" style="margin-bottom:16px">Rupto AI</div>
-      <div class="price">Diagnóstico Gratuito</div>
-      <div class="cancel">30 minutos · Você sai com clareza sobre o gargalo número 1 da sua operação</div>
-
-      <!-- Cal inline embed code begins (lazy-loaded on scroll into view) -->
-      <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-diagnostico"></div>
-      <!-- Cal inline embed code ends -->
-    </div>
-  </div>
-</section>
-
-<!-- FINAL -->
-<section>
-  <div class="wrap final">
-    <div class="eyebrow" style="margin-bottom:16px">O gargalo continua ativo</div>
-    <h2>Cada dia que passa, ele drena dinheiro.</h2>
-    <p>Você já sabe que tem um problema. Agora é só marcar 30 minutos pra descobrir onde ele está.</p>
-    <div class="ctas">
-      <a href="#entrar" class="btn btn-solid">Agendar Diagnóstico →</a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="top">
-      <div class="brandmark">
-        <img src="assets/img/rupto-logo.svg" alt="">
-        <div class="b">RUPTO AI</div>
-      </div>
-      <a href="https://www.linkedin.com/company/ruptoai" target="_blank" rel="noopener" class="social">LinkedIn ↗</a>
-    </div>
-    <div class="bottom">
-      <div class="f">© 2026 Rupto AI · Todos os direitos reservados</div>
-      <div class="legal">
-        <a href="legal/termos-de-uso.html">Termos de uso</a>
-        <a href="legal/politica-de-privacidade.html">Política de privacidade</a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script>
-  if('scrollRestoration' in history){history.scrollRestoration='manual'}
-  if(location.hash){history.replaceState(null,'',location.pathname+location.search);window.scrollTo(0,0)}
-
-  const burger=document.getElementById('burger');
-  const mobilemenu=document.getElementById('mobilemenu');
-  function closeMenu(){burger.classList.remove('open');mobilemenu.classList.remove('open');burger.setAttribute('aria-expanded','false')}
-  burger.addEventListener('click',()=>{
-    const open=burger.classList.toggle('open');
-    mobilemenu.classList.toggle('open',open);
-    burger.setAttribute('aria-expanded',open?'true':'false');
-  });
-  document.getElementById('mobilemenu-cta').addEventListener('click',closeMenu);
-  document.querySelectorAll('a[href="#entrar"]').forEach(a=>a.addEventListener('click',()=>{if(typeof loadCal==='function')loadCal()}));
-
-  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
-  document.querySelectorAll('section .wrap > *, .hero .wrap > *').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%4*40)+'ms';io.observe(el)});
-
-  let calLoaded=false;
-  function loadCal(){
-    if(calLoaded)return;
-    calLoaded=true;
-    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-    Cal("init", "diagnostico", {origin:"https://app.cal.com"});
-    Cal.config = Cal.config || {};
-    Cal.config.forwardQueryParams = true;
-    Cal.ns.diagnostico("inline", {
-      elementOrSelector:"#my-cal-inline-diagnostico",
-      config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
-      calLink: "whojuliooliveira/diagnostico",
-    });
-    Cal.ns.diagnostico("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-  }
-  const calIo=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){loadCal();calIo.disconnect()}}),{rootMargin:'400px'});
-  calIo.observe(document.getElementById('entrar'));
-</script>
-
-
-</body></html>
+    <section class="grafite final" id="conversa" aria-labelledby="titulo-conversa">
+      <h2 id="titulo-conversa">Me mostra <em>seu anúncio.</em></h2>
+      <p>Abrimos seu anúncio no Google Meet e eu mostro o que mudaria.</p>
+      <a class="bt" aria-disabled="true" data-agendar>Marcar uma conversa</a>
+    </section>
+  </main>
+</body>
+</html>

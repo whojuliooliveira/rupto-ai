@@ -1,0 +1,286 @@
+@font-face {
+  font-family: Newsreader;
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("fonts/newsreader-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Newsreader;
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("fonts/newsreader-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Caveat;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/caveat-medium.woff2") format("woff2");
+}
+
+:root {
+  --preto: #0D0D0C;
+  --grafite: #1B1A18;
+  --giz: #F5F3EC;
+  --amarelo: #FFC91F;
+  --lado: max(22px, calc((100% - 1040px) / 2));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--preto);
+  color: var(--giz);
+  font: 400 clamp(18px, 1.1vw + 14px, 21px) / 1.5 Newsreader, Georgia, serif;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -.018em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(42px, 8.4vw, 96px); }
+h2 { font-size: clamp(34px, 5.4vw, 62px); }
+h3 { font-size: clamp(19px, 6vw, 36px); }
+
+em { color: var(--amarelo); }
+a { color: inherit; }
+
+section {
+  padding: clamp(72px, 10vw, 128px) var(--lado);
+}
+
+.grafite {
+  background: var(--grafite);
+}
+
+.topo {
+  padding: 14px var(--lado);
+  border-bottom: 1px solid var(--grafite);
+}
+
+.marca {
+  display: block;
+  margin-block: 4px;
+  fill: var(--giz);
+}
+
+.bt {
+  display: inline-block;
+  background: var(--amarelo);
+  color: var(--preto);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  text-decoration: none;
+  padding: 16px 30px;
+  border-radius: 4px;
+}
+
+.bt[href]:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--giz);
+  outline-offset: 4px;
+}
+
+.hero {
+  text-align: center;
+  padding-block: clamp(84px, 12vw, 150px);
+}
+
+.hero h1 {
+  max-width: 11em;
+  margin: 0 auto;
+}
+
+.hero p {
+  max-width: 27em;
+  margin: 28px auto 36px;
+}
+
+.lead {
+  max-width: 32em;
+  margin-top: 22px;
+}
+
+.titulo-contido {
+  max-width: 14em;
+}
+
+.traco {
+  fill: none;
+  stroke: var(--giz);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.am {
+  stroke: var(--amarelo);
+}
+
+.mao {
+  font-family: Caveat, cursive;
+  font-weight: 500;
+  fill: var(--giz);
+}
+
+.mao-destaque,
+.pontos-destaque {
+  fill: var(--amarelo);
+}
+
+.pontos {
+  fill: var(--giz);
+}
+
+.perda {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 48px auto 0;
+}
+
+.perda.cel {
+  display: none;
+}
+
+.funil {
+  --coluna-desenho: clamp(92px, 36%, 380px);
+  margin-top: clamp(44px, 6vw, 76px);
+}
+
+.etapa {
+  display: grid;
+  grid-template-columns: var(--coluna-desenho) minmax(0, 1fr);
+  gap: clamp(18px, 5vw, 80px);
+  min-height: clamp(190px, 22vw, 250px);
+}
+
+.des {
+  position: relative;
+}
+
+.des svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tx {
+  align-self: center;
+  max-width: 23em;
+  padding: 16px 0;
+}
+
+.num {
+  color: var(--amarelo);
+  font-style: italic;
+}
+
+.tx h3 {
+  margin-bottom: 10px;
+}
+
+.funil-cliente {
+  width: var(--coluna-desenho);
+  padding-top: 8px;
+  color: var(--amarelo);
+  font: 500 clamp(36px, 4.6vw, 50px) / 1.2 Caveat, cursive;
+  text-align: center;
+}
+
+.duas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 28px clamp(32px, 7vw, 100px);
+}
+
+.oferta h2 {
+  font-size: clamp(34px, 4.3vw, 58px);
+}
+
+.texto-menor {
+  margin-top: 16px;
+  color: color-mix(in srgb, var(--giz) 76%, var(--grafite));
+  font-size: clamp(16px, 1.1vw + 8px, 18px);
+}
+
+.fundador-texto p {
+  max-width: 29em;
+  margin-top: 22px;
+}
+
+.fundador-foto {
+  display: block;
+  justify-self: end;
+  width: min(100%, 370px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 37%;
+}
+
+.final {
+  text-align: center;
+}
+
+.final h2 {
+  max-width: 14em;
+  margin: 0 auto;
+}
+
+.final p {
+  max-width: 28em;
+  margin: 22px auto 34px;
+}
+
+@media (max-width: 720px) {
+  .duas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fundador-foto {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 620px) {
+  .perda.pc { display: none; }
+
+  .perda.cel {
+    display: block;
+    max-width: 250px;
+    margin-top: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
